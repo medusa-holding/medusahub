@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado! - Medusa Holding</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .success-card {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .success-icon {
+            font-size: 80px;
+            color: #10b981;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #1f2937;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+        p {
+            color: #6b7280;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            color: white;
+        }
+        .home-btn {
+            background: #7c3aed;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .home-btn:hover {
+            transform: translateY(-2px);
+            color: white;
+        }
+        .timer {
+            font-size: 0.9rem;
+            color: #9ca3af;
+            margin-top: 30px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="success-card">
+        <div class="success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        
+        <h1>Solicitação Enviada com Sucesso!</h1>
+        
+        <p>
+            Recebemos sua solicitação de consulta estratégica. Nossa equipe entrará em contato 
+            em até <strong>24 horas úteis</strong> através do email ou telefone informado.
+        </p>
+        
+        <p style="font-size: 1rem;">
+            <strong>Dica:</strong> Enquanto isso, você já pode iniciar uma conversa direta 
+            conosco pelo WhatsApp para agilizar o processo!
+        </p>
+        
+        <div style="margin-top: 40px;">
+            <a href="https://wa.me/258874417307" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                Falar no WhatsApp Agora
+            </a>
+            
+            <a href="index.html" class="home-btn">
+                <i class="fas fa-home"></i>
+                Voltar ao Início
+            </a>
+        </div>
+        
+        <div class="timer">
+            <p id="countdown">Redirecionando em 10 segundos...</p>
+        </div>
+    </div>
+
+    <script>
+        // Redirecionamento automático após 10 segundos
+        let seconds = 10;
+        const countdownElement = document.getElementById('countdown');
+        const countdownInterval = setInterval(() => {
+            seconds--;
+            countdownElement.textContent = `Redirecionando em ${seconds} segundos...`;
+            
+            if (seconds <= 0) {
+                clearInterval(countdownInterval);
+                window.location.href = 'index.html';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
